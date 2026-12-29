@@ -8,6 +8,8 @@ const routes: { path: string; changeFrequency: "daily" | "weekly" | "monthly"; p
   { path: "/ministries", changeFrequency: "monthly", priority: 0.7 },
   { path: "/watch", changeFrequency: "weekly", priority: 0.7 },
   { path: "/events", changeFrequency: "weekly", priority: 0.7 },
+  { path: "/books", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/books/life-change", changeFrequency: "monthly", priority: 0.6 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

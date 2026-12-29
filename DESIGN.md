@@ -223,7 +223,7 @@ Headings use balanced wrapping; paragraphs use pretty wrapping. Times, dates and
 
 A single centered container of 88rem (1408px) with 16px side gutters, widening to 24px from 640px. The hero and the closing violet band are inset stages: they sit 12px from the viewport edge on phones (16px at 640px, 24px at 1024px), rounded, so the page opens and closes on a framed card rather than a full-bleed slab. The welcome photo band is the one deliberate full-bleed section.
 
-The site is six routes sharing one header, footer and closing band: Home (hero plus teasers that link out), About, Ministries, Watch, Events and Visit. Photography ships as WebP from `public/brand` and `public/img`; the PNG app icons stay PNG because the icon and social-image pipelines require it.
+The main routes share one header, footer and closing band: Home (hero plus teasers that link out), About, Ministries, Watch, Events, Books (with a reading page for Life Change) and Visit. Photography ships as WebP from `public/brand` and `public/img`; the PNG app icons stay PNG because the icon and social-image pipelines require it.
 
 Vertical rhythm: every content section takes the same 56px of top and bottom padding, 80px from 640px, so the gap between two sections on the ground is 112px on phones and 160px from 640px. Inset panels (verse of the day, closing band) sit on bottom padding only. A section heading sits 56px above its content; a poster rail sits 40px below its heading. Cards pad 32px, 40px from 640px.
 
